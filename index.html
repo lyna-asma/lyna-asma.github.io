@@ -24,23 +24,24 @@
 <body id="top">
   <div class="ambient-bg" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
 
   <header class="site-header">
-    <nav class="nav-inner" aria-label="Primary navigation">
+    <nav class="nav-inner" aria-label="Primary navigation" data-i18n-aria="navAria">
       <a href="#top" class="brand">
         <img class="brand-mark" src="1781281454510.png" alt="Adjal Lyna Asma" width="36" height="36">
         <span>lyna-asma</span>
       </a>
 
       <ul id="nav-menu" class="nav-links">
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#education" data-i18n="navEducation">Education</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Passer en français" title="Passer en français">FR</button>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Toggle light / dark theme">
           <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
@@ -50,13 +51,13 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
-        <a class="nav-github" href="https://github.com/lyna-asma" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+        <a class="nav-github" href="https://github.com/lyna-asma" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)" data-i18n-aria="githubAria">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
           </svg>
           <span>@lyna-asma</span>
         </a>
-        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" data-i18n-aria="menuToggleAria" aria-expanded="false" aria-controls="nav-menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"></line>
             <line x1="4" y1="12" x2="20" y2="12"></line>
@@ -69,35 +70,35 @@
 
   <main id="main-content">
     <!-- ================= HERO BENTO ================= -->
-    <section id="hero" aria-label="Introduction">
+    <section id="hero" aria-label="Introduction" data-i18n-aria="heroAria">
       <div class="bento-grid">
         <div class="bento-card hero-main col-8">
           <div>
             <div class="status-pill">
               <span class="status-dot" aria-hidden="true"></span>
-              <span>M. Networks &amp; Distributed Systems · USTHB</span>
+              <span data-i18n="heroStatus">M. Networks &amp; Distributed Systems · USTHB</span>
             </div>
           </div>
 
           <div>
             <h1>Adjal Lyna Asma</h1>
-            <p class="hero-role">
+            <p class="hero-role" data-i18n-html="heroRole">
               Full-Stack Developer <span>&amp;</span> Security / Infrastructure Enthusiast
             </p>
-            <p class="hero-bio">
+            <p class="hero-bio" data-i18n="heroBio">
               Computer Science Master's student at USTHB (Algiers) building reliable full-stack platforms, security-oriented backends, and virtualized lab infrastructures. Focused on clean architecture, automated real-database testing, CI/CD pipelines, and structured agentic engineering workflows.
             </p>
           </div>
 
           <div class="cta-row">
             <a href="#projects" class="btn btn-primary">
-              Explore Projects
+              <span data-i18n="ctaProjects">Explore Projects</span>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
-            <a href="https://github.com/lyna-asma" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <a href="https://github.com/lyna-asma" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaGithub">
               GitHub Profile
             </a>
-            <a href="#contact" class="btn btn-ghost">
+            <a href="#contact" class="btn btn-ghost" data-i18n="ctaContact">
               Get in Touch
             </a>
           </div>
@@ -105,29 +106,29 @@
 
         <div class="hero-side col-4">
           <div class="bento-card">
-            <div class="panel-label">Profile Snapshot</div>
+            <div class="panel-label" data-i18n="snapshotTitle">Profile Snapshot</div>
             <div class="profile-meta-list">
               <div class="profile-meta-item">
-                <span class="meta-k">Location</span>
-                <span class="meta-v">Algiers, Algeria</span>
+                <span class="meta-k" data-i18n="metaLocation">Location</span>
+                <span class="meta-v" data-i18n="metaLocationVal">Algiers, Algeria</span>
               </div>
               <div class="profile-meta-item">
-                <span class="meta-k">University</span>
+                <span class="meta-k" data-i18n="metaUniversity">University</span>
                 <span class="meta-v">USTHB</span>
               </div>
               <div class="profile-meta-item">
-                <span class="meta-k">Track</span>
-                <span class="meta-v">Networks &amp; Distributed Systems</span>
+                <span class="meta-k" data-i18n="metaTrack">Track</span>
+                <span class="meta-v" data-i18n="metaTrackVal">Networks &amp; Distributed Systems</span>
               </div>
               <div class="profile-meta-item">
-                <span class="meta-k">Focus</span>
-                <span class="meta-v">Full-Stack Development . Backend Security</span>
+                <span class="meta-k" data-i18n="metaFocus">Focus</span>
+                <span class="meta-v" data-i18n="metaFocusVal">Full-Stack Development · Backend Security</span>
               </div>
             </div>
           </div>
 
           <div class="bento-card">
-            <div class="panel-label">Core Stack &amp; Availability</div>
+            <div class="panel-label" data-i18n="stackTitle">Core Stack &amp; Availability</div>
             <div class="pill-list" style="margin-bottom: 14px;">
               <span class="pill pill-accent-mauve">Node.js</span>
               <span class="pill pill-accent-mauve">TypeScript</span>
@@ -139,12 +140,12 @@
             </div>
             <div class="profile-meta-list" style="margin-top: 0;">
               <div class="profile-meta-item">
-                <span class="meta-k">Open To</span>
-                <span class="meta-v">Internships · Collaborations</span>
+                <span class="meta-k" data-i18n="metaOpenTo">Open To</span>
+                <span class="meta-v" data-i18n="metaOpenToVal">Internships · Collaborations</span>
               </div>
               <div class="profile-meta-item">
-                <span class="meta-k">Languages</span>
-                <span class="meta-v">AR Native · EN B2/C1 · FR B1/B2</span>
+                <span class="meta-k" data-i18n="metaLanguages">Languages</span>
+                <span class="meta-v" data-i18n="metaLanguagesVal">AR Native · EN B2/C1 · FR B1/B2</span>
               </div>
             </div>
           </div>
@@ -156,15 +157,15 @@
     <section id="projects" aria-labelledby="projects-heading">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Selected Work</div>
-          <h2 id="projects-heading">Featured Projects</h2>
+          <div class="section-kicker" data-i18n="projectsKicker">Selected Work</div>
+          <h2 id="projects-heading" data-i18n="projectsHeading">Featured Projects</h2>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filter projects by category">
-          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
-          <button class="filter-btn" type="button" data-filter="security" aria-pressed="false">Security &amp; Infra</button>
-          <button class="filter-btn" type="button" data-filter="practice" aria-pressed="false">Practice</button>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" data-i18n-aria="filterAria">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false" data-i18n="filterFullstack">Full-Stack</button>
+          <button class="filter-btn" type="button" data-filter="security" aria-pressed="false" data-i18n="filterSecurity">Security &amp; Infra</button>
+          <button class="filter-btn" type="button" data-filter="practice" aria-pressed="false" data-i18n="filterPractice">Practice</button>
         </div>
       </div>
 
@@ -174,8 +175,8 @@
           <div style="display:flex; flex-direction:column; justify-content:space-between; gap:18px;">
             <div>
               <div class="project-top">
-                <span class="badge badge-mauve">Featured Full-Stack Platform</span>
-                <span class="badge badge-neutral">Simulated-Money Demo</span>
+                <span class="badge badge-mauve" data-i18n="blendinarBadge1">Featured Full-Stack Platform</span>
+                <span class="badge badge-neutral" data-i18n="blendinarBadge2">Simulated-Money Demo</span>
               </div>
 
               <h3 class="project-title">
@@ -185,7 +186,7 @@
                 </a>
               </h3>
 
-              <p class="project-desc">
+              <p class="project-desc" data-i18n="blendinarDesc">
                 End-to-end cash-to-online payment platform designed for tourists and expats in Algeria. Users load DZD cash through verified agents, pay local websites online seamlessly, and cash out any remaining balance before departure. Engineered as a complete full-stack system with strict database integrity, containerized services, CI pipelines, and a structured multi-agent development workflow.
               </p>
 
@@ -203,7 +204,7 @@
 
             <div class="project-footer">
               <a class="project-link" href="https://github.com/lyna-asma/blendinar-platform" target="_blank" rel="noopener noreferrer">
-                View Repository on GitHub
+                <span data-i18n="viewRepo">View Repository on GitHub</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </a>
               <span class="project-meta-note">lyna-asma/blendinar-platform</span>
@@ -212,29 +213,29 @@
 
           <div class="case-study-panel">
             <div>
-              <div class="panel-label">Platform Flow</div>
+              <div class="panel-label" data-i18n="blendinarFlowLabel">Platform Flow</div>
               <div class="flow-steps">
                 <div class="flow-step">
-                  <div class="flow-step-num">01 · LOAD</div>
-                  <div class="flow-step-title">DZD cash-in via agents</div>
+                  <div class="flow-step-num" data-i18n="blendinarStep1Num">01 · LOAD</div>
+                  <div class="flow-step-title" data-i18n="blendinarStep1Title">DZD cash-in via agents</div>
                 </div>
                 <div class="flow-step">
-                  <div class="flow-step-num">02 · PAY</div>
-                  <div class="flow-step-title">Online checkout locally</div>
+                  <div class="flow-step-num" data-i18n="blendinarStep2Num">02 · PAY</div>
+                  <div class="flow-step-title" data-i18n="blendinarStep2Title">Online checkout locally</div>
                 </div>
                 <div class="flow-step">
-                  <div class="flow-step-num">03 · EXIT</div>
-                  <div class="flow-step-title">Cash-out before departure</div>
+                  <div class="flow-step-num" data-i18n="blendinarStep3Num">03 · EXIT</div>
+                  <div class="flow-step-title" data-i18n="blendinarStep3Title">Cash-out before departure</div>
                 </div>
               </div>
             </div>
 
             <div>
-              <div class="panel-label">Engineering Proof</div>
+              <div class="panel-label" data-i18n="blendinarProofLabel">Engineering Proof</div>
               <ul class="proof-list">
-                <li><strong>214 automated tests</strong> running against a real PostgreSQL database</li>
-                <li>Containerized with <strong>Docker</strong> &amp; continuous integration via <strong>GitHub Actions</strong></li>
-                <li>Built with a structured <strong>5-agent workflow</strong> (<code>AGENTS.md</code>, Google Antigravity)</li>
+                <li data-i18n-html="blendinarProof1"><strong>214 automated tests</strong> running against a real PostgreSQL database</li>
+                <li data-i18n-html="blendinarProof2">Containerized with <strong>Docker</strong> &amp; continuous integration via <strong>GitHub Actions</strong></li>
+                <li data-i18n-html="blendinarProof3">Built with a structured <strong>5-agent workflow</strong> (<code>AGENTS.md</code>, Google Antigravity)</li>
               </ul>
             </div>
           </div>
@@ -244,8 +245,8 @@
         <article class="bento-card interactive project-card col-7 reveal" data-category="security">
           <div>
             <div class="project-top">
-              <span class="badge badge-blue">PFE / Internship</span>
-              <a class="org-link" href="https://www.dpworld.com/ports-terminals/algeria/djazair" target="_blank" rel="noopener noreferrer" aria-label="DP World Djazair official website">
+              <span class="badge badge-blue" data-i18n="siemBadge">PFE / Internship</span>
+              <a class="org-link" href="https://www.dpworld.com/ports-terminals/algeria/djazair" target="_blank" rel="noopener noreferrer" aria-label="DP World Djazair official website" data-i18n-aria="dpworldAria">
                 <span class="org-logo-wrap">
                   <img class="org-logo" src="https://www.google.com/s2/favicons?domain=dpworld.com&sz=64" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-fallback')">
                   <span class="org-logo-fallback" aria-hidden="true">DP</span>
@@ -255,9 +256,9 @@
               </a>
             </div>
 
-            <h3 class="project-title">AI-Enhanced Mini-SIEM Dashboard Backend </h3>
+            <h3 class="project-title" data-i18n="siemTitle">AI-Enhanced Mini-SIEM Dashboard Backend</h3>
 
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="siemDesc">
               Security operations backend built on top of the Wazuh SIEM API as its primary telemetry source. Implements FastAPI with RBAC/JWT authentication, SQLite persistence for SOC analyst notes and IOCs, and local Ollama LLM integration for single-alert triage and analysis — deployed across a virtualized Proxmox and OPNsense network infrastructure.
             </p>
 
@@ -273,7 +274,7 @@
           </div>
 
           <div class="project-footer">
-            <span class="project-meta-note">Bachelor's Final-Year Project · Internal Infrastructure</span>
+            <span class="project-meta-note" data-i18n="siemFooter">Bachelor's Final-Year Project · Internal Infrastructure</span>
           </div>
         </article>
 
@@ -282,17 +283,17 @@
           <div>
             <div class="project-top">
               <span class="badge badge-mauve">Full-Stack</span>
-              <span class="badge badge-neutral">Course Exam</span>
+              <span class="badge badge-neutral" data-i18n="wearlynBadge">Course Exam</span>
             </div>
 
             <h3 class="project-title">
               <a href="https://github.com/lyna-asma/wearlyn" target="_blank" rel="noopener noreferrer">
-                Wearlyn Platform
+                <span data-i18n="wearlynTitle">Wearlyn Platform</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </a>
             </h3>
 
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="wearlynDesc">
               End-to-end e-commerce web application developed as a full-stack introductory bootcamp final exam. Includes product catalog management, persistent shopping cart workflows, and authenticated user accounts backed by a relational schema.
             </p>
 
@@ -305,7 +306,7 @@
 
           <div class="project-footer">
             <a class="project-link" href="https://github.com/lyna-asma/wearlyn" target="_blank" rel="noopener noreferrer">
-              View Repository on GitHub
+              <span data-i18n="viewRepo">View Repository on GitHub</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
             <span class="project-meta-note">lyna-asma/wearlyn</span>
@@ -316,26 +317,26 @@
         <article class="bento-card interactive project-card col-12 reveal" data-category="practice">
           <div>
             <div class="project-top">
-              <span class="badge badge-neutral">Academic Practice</span>
+              <span class="badge badge-neutral" data-i18n="practiceBadge">Academic Practice</span>
             </div>
 
             <div class="practice-grid">
               <div class="practice-tile">
-                <h4>Movie Library</h4>
-                <p>Terminal based API for browsing, filtering, and managing movie entries.</p>
+                <h4 data-i18n="practice1Title">Movie Library</h4>
+                <p data-i18n="practice1Desc">Terminal based API for browsing, filtering, and managing movie entries.</p>
               </div>
               <div class="practice-tile">
-                <h4>Puzzle Solver</h4>
-                <p>Simple puzzle interface combining visual grid state with structured solving logic.</p>
+                <h4 data-i18n="practice2Title">Puzzle Solver</h4>
+                <p data-i18n="practice2Desc">Simple puzzle interface combining visual grid state with structured solving logic.</p>
               </div>
               <div class="practice-tile">
-                <h4>Calculator</h4>
-                <p> Built for OOP practice with no UI , Terminal based .</p>
+                <h4 data-i18n="practice3Title">Calculator</h4>
+                <p data-i18n="practice3Desc">Built for OOP practice with no UI, terminal based.</p>
               </div>
             </div>
 
             <div class="pill-list">
-              <span class="pill pill-accent-mauve">OOP</span>
+              <span class="pill pill-accent-mauve" data-i18n="pillOop">OOP</span>
               <span class="pill pill-accent-mauve">Java</span>
             </div>
           </div>
@@ -347,8 +348,8 @@
     <section id="skills" aria-labelledby="skills-heading">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Technical Stack</div>
-          <h2 id="skills-heading">4-Pillar Engineering Skills</h2>
+          <div class="section-kicker" data-i18n="skillsKicker">Technical Stack</div>
+          <h2 id="skills-heading" data-i18n="skillsHeading">4-Pillar Engineering Skills</h2>
         </div>
       </div>
 
@@ -360,8 +361,8 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
             </div>
             <div>
-              <h3 class="pillar-title">Backend &amp; Databases</h3>
-              <p class="pillar-sub">APIs, relational modeling &amp; server architectures</p>
+              <h3 class="pillar-title" data-i18n="pillar1Title">Backend &amp; Databases</h3>
+              <p class="pillar-sub" data-i18n="pillar1Sub">APIs, relational modeling &amp; server architectures</p>
             </div>
           </div>
           <div class="pill-list">
@@ -385,8 +386,8 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M9 20V9"/></svg>
             </div>
             <div>
-              <h3 class="pillar-title">Frontend</h3>
-              <p class="pillar-sub">Component UI, state management &amp; modern CSS</p>
+              <h3 class="pillar-title" data-i18n="pillar2Title">Frontend</h3>
+              <p class="pillar-sub" data-i18n="pillar2Sub">Component UI, state management &amp; modern CSS</p>
             </div>
           </div>
           <div class="pill-list">
@@ -407,8 +408,8 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <div>
-              <h3 class="pillar-title">Security &amp; Virtual Infrastructure</h3>
-              <p class="pillar-sub">SIEM telemetry, virtualization &amp; network design</p>
+              <h3 class="pillar-title" data-i18n="pillar3Title">Security &amp; Virtual Infrastructure</h3>
+              <p class="pillar-sub" data-i18n="pillar3Sub">SIEM telemetry, virtualization &amp; network design</p>
             </div>
           </div>
           <div class="pill-list">
@@ -417,7 +418,7 @@
             <span class="pill pill-accent-mauve">Proxmox</span>
             <span class="pill">Ollama (LLM)</span>
             <span class="pill">Linux (Ubuntu / Windows Server)</span>
-            <span class="pill">Network Architecture</span>
+            <span class="pill" data-i18n="pillNetworkArch">Network Architecture</span>
           </div>
         </div>
 
@@ -428,8 +429,8 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             </div>
             <div>
-              <h3 class="pillar-title">Testing, DevOps &amp; AI Workflows</h3>
-              <p class="pillar-sub">Automated verification, containers &amp; agentic dev</p>
+              <h3 class="pillar-title" data-i18n="pillar4Title">Testing, DevOps &amp; AI Workflows</h3>
+              <p class="pillar-sub" data-i18n="pillar4Sub">Automated verification, containers &amp; agentic dev</p>
             </div>
           </div>
           <div class="pill-list">
@@ -437,7 +438,7 @@
             <span class="pill pill-accent-blue">Docker</span>
             <span class="pill pill-accent-blue">GitHub Actions (CI/CD)</span>
             <span class="pill">Git</span>
-            <span class="pill pill-accent-mauve">Agentic Workflows (Google Antigravity)</span>
+            <span class="pill pill-accent-mauve" data-i18n="pillAgentic">Agentic Workflows (Google Antigravity)</span>
           </div>
         </div>
       </div>
@@ -447,21 +448,21 @@
     <section id="education" aria-labelledby="education-heading">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Background</div>
-          <h2 id="education-heading">Education, Training &amp; Languages</h2>
+          <div class="section-kicker" data-i18n="eduKicker">Background</div>
+          <h2 id="education-heading" data-i18n="eduHeading">Education, Training &amp; Languages</h2>
         </div>
       </div>
 
       <div class="bento-grid">
         <!-- Chronological Timeline -->
         <div class="bento-card col-8 reveal">
-          <div class="panel-label">Chronological Timeline</div>
+          <div class="panel-label" data-i18n="timelineLabel">Chronological Timeline</div>
           <div class="timeline">
             <div class="timeline-item">
               <span class="timeline-dot" aria-hidden="true"></span>
               <div class="timeline-top">
-                <h3 class="timeline-title">Master's in Networks &amp; Distributed Systems</h3>
-                <span class="timeline-date">2026 – present</span>
+                <h3 class="timeline-title" data-i18n="edu1Title">Master's in Networks &amp; Distributed Systems</h3>
+                <span class="timeline-date" data-i18n="edu1Date">2026 – present</span>
               </div>
               <div class="org-row">
                 <a class="org-link" href="https://finfo.usthb.dz/pages/Master-R%C3%A9seaux-et-Syst%C3%A8mes-Distribu%C3%A9s" target="_blank" rel="noopener noreferrer">
@@ -469,7 +470,7 @@
                     <img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/USTHB.png?width=64" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-fallback')">
                     <span class="org-logo-fallback" aria-hidden="true">US</span>
                   </span>
-                  <span>USTHB — Houari Boumediene University of Science &amp; Technology, Algiers</span>
+                  <span data-i18n="orgUsthb">USTHB — Houari Boumediene University of Science &amp; Technology, Algiers</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
@@ -478,7 +479,7 @@
             <div class="timeline-item">
               <span class="timeline-dot" aria-hidden="true"></span>
               <div class="timeline-top">
-                <h3 class="timeline-title">Bachelor of Computer Science (Systems &amp; Software Engineering)</h3>
+                <h3 class="timeline-title" data-i18n="edu2Title">Bachelor of Computer Science (Systems &amp; Software Engineering)</h3>
                 <span class="timeline-date">2026</span>
               </div>
               <div class="org-row">
@@ -487,12 +488,12 @@
                     <img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/USTHB.png?width=64" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-fallback')">
                     <span class="org-logo-fallback" aria-hidden="true">US</span>
                   </span>
-                  <span>USTHB — Houari Boumediene University of Science &amp; Technology, Algiers</span>
+                  <span data-i18n="orgUsthb">USTHB — Houari Boumediene University of Science &amp; Technology, Algiers</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View Full Stack Open certificate on LinkedIn">
+                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View certificate on LinkedIn" data-i18n-aria="certAria">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                  View Certificate
+                  <span data-i18n="viewCert">View Certificate</span>
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
@@ -502,7 +503,7 @@
               <span class="timeline-dot" aria-hidden="true"></span>
               <div class="timeline-top">
                 <h3 class="timeline-title">AI Dev Tools Zoomcamp</h3>
-                <span class="timeline-date">Completed</span>
+                <span class="timeline-date" data-i18n="statusCompleted">Completed</span>
               </div>
               <div class="org-row">
                 <a class="org-link" href="https://datatalks.club/" target="_blank" rel="noopener noreferrer">
@@ -513,9 +514,9 @@
                   <span>DataTalks.Club</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View AI Dev Tools Zoomcamp certificate on LinkedIn">
+                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View AI Dev Tools Zoomcamp certificate on LinkedIn" data-i18n-aria="certAria">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                  View Certificate
+                  <span data-i18n="viewCert">View Certificate</span>
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
@@ -525,7 +526,7 @@
               <span class="timeline-dot in-progress" aria-hidden="true"></span>
               <div class="timeline-top">
                 <h3 class="timeline-title">Full Stack Open</h3>
-                <span class="timeline-date">In progress</span>
+                <span class="timeline-date" data-i18n="statusInProgress">In progress</span>
               </div>
               <div class="org-row">
                 <a class="org-link" href="https://fullstackopen.com/en/" target="_blank" rel="noopener noreferrer">
@@ -533,23 +534,23 @@
                     <img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_University_of_Helsinki_fi.svg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-fallback')">
                     <span class="org-logo-fallback" aria-hidden="true">UH</span>
                   </span>
-                  <span>University of Helsinki</span>
+                  <span data-i18n="orgHelsinki">University of Helsinki</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View Full Stack Open certificate on LinkedIn">
+                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View Full Stack Open certificate on LinkedIn" data-i18n-aria="certAria">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                  View Certificate
+                  <span data-i18n="viewCert">View Certificate</span>
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
-              <p class="timeline-note">First 8 parts completed; Docker &amp; CI/CD in progress</p>
+              <p class="timeline-note" data-i18n="edu4Note">First 8 parts completed; Docker &amp; CI/CD in progress</p>
             </div>
 
             <div class="timeline-item">
               <span class="timeline-dot in-progress" aria-hidden="true"></span>
               <div class="timeline-top">
                 <h3 class="timeline-title">Cisco Introduction to Networking</h3>
-                <span class="timeline-date">Enrolled</span>
+                <span class="timeline-date" data-i18n="statusEnrolled">Enrolled</span>
               </div>
               <div class="org-row">
                 <a class="org-link" href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">
@@ -561,14 +562,14 @@
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
-              <p class="timeline-note">Enrolled through USTHB</p>
+              <p class="timeline-note" data-i18n="edu5Note">Enrolled through USTHB</p>
             </div>
 
             <div class="timeline-item">
               <span class="timeline-dot" aria-hidden="true"></span>
               <div class="timeline-top">
-                <h3 class="timeline-title">Full-Stack Web Development Bootcamp</h3>
-                <span class="timeline-date">July – Nov 2025</span>
+                <h3 class="timeline-title" data-i18n="edu6Title">Full-Stack Web Development Bootcamp</h3>
+                <span class="timeline-date" data-i18n="edu6Date">July – Nov 2025</span>
               </div>
               <div class="org-row">
                 <a class="org-link" href="https://qotra.academy/" target="_blank" rel="noopener noreferrer">
@@ -579,9 +580,9 @@
                   <span>Qotra Learning</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View Qotra Learning certificate on LinkedIn">
+                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View Qotra Learning certificate on LinkedIn" data-i18n-aria="certAria">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                  View Certificate
+                  <span data-i18n="viewCert">View Certificate</span>
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
@@ -590,7 +591,7 @@
             <div class="timeline-item">
               <span class="timeline-dot" aria-hidden="true"></span>
               <div class="timeline-top">
-                <h3 class="timeline-title">English Language Proficiency — B2 Certified</h3>
+                <h3 class="timeline-title" data-i18n="edu7Title">English Language Proficiency — B2 Certified</h3>
                 <span class="timeline-date">2022</span>
               </div>
               <div class="org-row">
@@ -603,12 +604,12 @@
                       <circle cx="16.5" cy="16.5" r="3.6" fill="#23085a"/>
                     </svg>
                   </span>
-                  <span>British Council Algiers</span>
+                  <span data-i18n="orgBritishCouncil">British Council Algiers</span>
                   <svg class="org-ext-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View British Council B2 certificate on LinkedIn">
+                <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View British Council B2 certificate on LinkedIn" data-i18n-aria="certAria">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                  View Certificate
+                  <span data-i18n="viewCert">View Certificate</span>
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
               </div>
@@ -619,30 +620,30 @@
         <!-- Languages + Active Focus -->
         <div class="col-4" style="display:flex; flex-direction:column; gap:16px;">
           <div class="bento-card reveal">
-            <div class="panel-label">Languages</div>
+            <div class="panel-label" data-i18n="languagesLabel">Languages</div>
             <div class="lang-list">
               <div>
                 <div class="lang-head">
-                  <span class="lang-name">Arabic</span>
-                  <span class="lang-level">Native</span>
+                  <span class="lang-name" data-i18n="langArabic">Arabic</span>
+                  <span class="lang-level" data-i18n="langArabicLevel">Native</span>
                 </div>
-                <div class="lang-track" role="progressbar" aria-label="Arabic proficiency: Native" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="lang-track" role="progressbar" aria-label="Arabic proficiency: Native" data-i18n-aria="langArabicAria" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
                   <div class="lang-fill" style="width:100%;"></div>
                 </div>
               </div>
 
               <div>
                 <div class="lang-head">
-                  <span class="lang-name">English</span>
-                  <span class="lang-level">C1 — B2 Certified</span>
+                  <span class="lang-name" data-i18n="langEnglish">English</span>
+                  <span class="lang-level" data-i18n="langEnglishLevel">C1 — B2 Certified</span>
                 </div>
-                <div class="lang-track" role="progressbar" aria-label="English proficiency: C1, B2 Certified" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="lang-track" role="progressbar" aria-label="English proficiency: C1, B2 Certified" data-i18n-aria="langEnglishAria" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                   <div class="lang-fill" style="width:90%;"></div>
                 </div>
                 <div style="margin-top: 8px;">
-                  <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View English B2 certificate on LinkedIn">
+                  <a class="cert-btn" href="https://www.linkedin.com/in/lyna-asma-adjal-487556296/details/certifications/" target="_blank" rel="noopener noreferrer" aria-label="View English B2 certificate on LinkedIn" data-i18n-aria="certAria">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-                    View Certificate
+                    <span data-i18n="viewCert">View Certificate</span>
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                   </a>
                 </div>
@@ -650,10 +651,10 @@
 
               <div>
                 <div class="lang-head">
-                  <span class="lang-name">French</span>
+                  <span class="lang-name" data-i18n="langFrench">French</span>
                   <span class="lang-level">B1 / B2</span>
                 </div>
-                <div class="lang-track" role="progressbar" aria-label="French proficiency: B1/B2" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                <div class="lang-track" role="progressbar" aria-label="French proficiency: B1/B2" data-i18n-aria="langFrenchAria" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
                   <div class="lang-fill" style="width:72%;"></div>
                 </div>
               </div>
@@ -661,11 +662,11 @@
           </div>
 
           <div class="bento-card reveal">
-            <div class="panel-label">Currently Building &amp; Learning</div>
+            <div class="panel-label" data-i18n="focusLabel">Currently Building &amp; Learning</div>
             <ul class="focus-card-list">
-              <li>Distributed systems &amp; network architecture at USTHB</li>
-              <li>Docker &amp; CI/CD modules in Full Stack Open</li>
-              <li>AI-assisted development &amp; multi-agent engineering workflows</li>
+              <li data-i18n="focus1">Distributed systems &amp; network architecture at USTHB</li>
+              <li data-i18n="focus2">Docker &amp; CI/CD modules in Full Stack Open</li>
+              <li data-i18n="focus3">AI-assisted development &amp; multi-agent engineering workflows</li>
             </ul>
           </div>
         </div>
@@ -678,9 +679,9 @@
         <div class="contact-grid" style="align-items: start;">
           <div class="contact-info">
             <div>
-              <div class="section-kicker">Contact</div>
-              <h2 id="contact-heading">Let's build something reliable.</h2>
-              <p class="contact-lead">
+              <div class="section-kicker" data-i18n="contactKicker">Contact</div>
+              <h2 id="contact-heading" data-i18n="contactHeading">Let's build something reliable.</h2>
+              <p class="contact-lead" data-i18n="contactLead">
                 Open to internships, full-stack engineering roles, and security or infrastructure collaborations. Send a message directly from here or reach out via email and LinkedIn.
               </p>
             </div>
@@ -699,11 +700,11 @@
                     </svg>
                   </span>
                   <div class="contact-tile-left">
-                    <span class="contact-tile-label">Email</span>
+                    <span class="contact-tile-label" data-i18n="contactEmailLabel">Email</span>
                     <span class="contact-tile-val">lynaasma.etude@gmail.com</span>
                   </div>
                 </a>
-                <button class="copy-btn" type="button" id="copy-email-btn" data-email="lynaasma.etude@gmail.com" aria-label="Copy email address">
+                <button class="copy-btn" type="button" id="copy-email-btn" data-email="lynaasma.etude@gmail.com" aria-label="Copy email address" data-i18n="copyBtn" data-i18n-aria="copyBtnAria">
                   Copy
                 </button>
               </div>
@@ -749,8 +750,8 @@
                     </svg>
                   </span>
                   <div class="contact-tile-left">
-                    <span class="contact-tile-label">Location</span>
-                    <span class="contact-tile-val">Algiers, Algeria</span>
+                    <span class="contact-tile-label" data-i18n="metaLocation">Location</span>
+                    <span class="contact-tile-val" data-i18n="metaLocationVal">Algiers, Algeria</span>
                   </div>
                 </div>
               </div>
@@ -758,7 +759,7 @@
           </div>
 
           <div class="contact-form-panel">
-            <div class="panel-label">Send a Direct Message</div>
+            <div class="panel-label" data-i18n="formTitle">Send a Direct Message</div>
             <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
               <!-- Web3Forms access key (get yours free at https://web3forms.com) & spam honeypot -->
               <input type="hidden" name="access_key" value="2eb44f4c-aad6-498f-bc3a-1fa0dd2ad7e0">
@@ -767,23 +768,23 @@
 
               <div class="form-row">
                 <div class="form-field">
-                  <label for="sender-name">Name</label>
-                  <input id="sender-name" name="name" type="text" required autocomplete="name" placeholder="Your name">
+                  <label for="sender-name" data-i18n="formNameLabel">Name</label>
+                  <input id="sender-name" name="name" type="text" required autocomplete="name" placeholder="Your name" data-i18n-placeholder="formNamePlaceholder">
                 </div>
                 <div class="form-field">
-                  <label for="sender-email">Email</label>
-                  <input id="sender-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+                  <label for="sender-email" data-i18n="formEmailLabel">Email</label>
+                  <input id="sender-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" data-i18n-placeholder="formEmailPlaceholder">
                 </div>
               </div>
 
               <div class="form-field">
-                <label for="sender-message">Message</label>
-                <textarea id="sender-message" name="message" required placeholder="Tell me about the opportunity, project, or question..."></textarea>
+                <label for="sender-message" data-i18n="formMessageLabel">Message</label>
+                <textarea id="sender-message" name="message" required placeholder="Tell me about the opportunity, project, or question..." data-i18n-placeholder="formMessagePlaceholder"></textarea>
               </div>
 
               <div class="form-actions">
                 <button type="submit" id="contact-submit-btn" class="btn btn-primary">
-                  Send Message
+                  <span data-i18n="formSubmit">Send Message</span>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
                 </button>
                 <span id="form-status" class="form-status" role="status" aria-live="polite"></span>
@@ -797,12 +798,12 @@
   </main>
 
   <footer>
-    <span>© 2026 Adjal Lyna Asma · Algiers</span>
+    <span data-i18n="footerCopy">© 2026 Adjal Lyna Asma · Algiers</span>
     <div class="footer-links">
-      <a href="#top">Top</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
+      <a href="#top" data-i18n="footerTop">Top</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#education" data-i18n="navEducation">Education</a>
       <a href="https://github.com/lyna-asma" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </footer>

@@ -1471,9 +1471,9 @@ footer {
   }
 }
 
-/* Theme Toggle Button */
-.theme-toggle {
-  width: 36px;
+/* Theme & Language Toggle Buttons */
+.theme-toggle,
+.lang-toggle {
   height: 36px;
   border-radius: 999px;
   border: 1px solid var(--border);
@@ -1486,7 +1486,21 @@ footer {
   transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
 }
 
-.theme-toggle:hover {
+.theme-toggle {
+  width: 36px;
+}
+
+.lang-toggle {
+  min-width: 40px;
+  padding: 0 11px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.theme-toggle:hover,
+.lang-toggle:hover {
   color: var(--text-primary);
   border-color: var(--border-strong);
   background: var(--bg-elevated-2);
